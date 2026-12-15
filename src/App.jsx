@@ -1,7 +1,15 @@
+import {Helmet} from 'react-helmet';
+
 function App() {
   return (
     <>
+      <Helmet>
+        <title>extensif</title>
+        <meta name="description" content="extensif website" />
+      </Helmet>
+
       <header role="banner"></header>
+      
       <main role="main">
         <section id="head">
           <h1>EXTENSIF</h1>
