@@ -1,4 +1,5 @@
 import {Helmet} from 'react-helmet';
+import {NavLink} from 'react-router';
 
 function App() {
   return (
@@ -8,8 +9,16 @@ function App() {
         <meta name="description" content="extensif website" />
       </Helmet>
 
-      <header role="banner"></header>
-      
+      <header role="banner">
+        <nav>
+          <ul>
+            <li>
+              <NavLink to="/about">À propos</NavLink>
+            </li>
+          </ul>
+        </nav>
+      </header>
+
       <main role="main">
         <section id="head">
           <h1>EXTENSIF</h1>
