@@ -1,15 +1,13 @@
-import { StrictMode } from 'react'
+// import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
-import {
-  createBrowserRouter, 
-  RouterProvider
-} from 'react-router';
+import { createHashRouter } from "react-router";
+import { RouterProvider } from "react-router/dom";
 
 import './index.scss'
 import App from './App.jsx'
 import About from './About.jsx'
 
-let router = createBrowserRouter([
+let router = createHashRouter([
   {
     path: '/',
     Component: App

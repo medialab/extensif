@@ -8,5 +8,5 @@ export default defineConfig(({mode}) => ({
     apply: 'serve',
   },
   plugins: [react()],
-  base: mode ===  'development' ? '' : '/extensif/'
+  base: mode === 'development' ? '' : '/extensif/'
 }))
