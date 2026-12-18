@@ -1,5 +1,7 @@
-import react from '@vitejs/plugin-react'
-import { defineConfig } from 'vite'
+import { defineConfig } from 'vite';
+import react from '@vitejs/plugin-react';
+// vite-plugin-svgr method
+import svgr from 'vite-plugin-svgr';
 
 // https://vite.dev/config/
 export default defineConfig(({mode}) => ({
@@ -7,6 +9,6 @@ export default defineConfig(({mode}) => ({
     // Remove this `apply` property to enable devtools for build as well
     apply: 'serve',
   },
-  plugins: [react()],
+  plugins: [react(), svgr()],
   base: mode === 'development' ? '' : '/extensif/'
-}))
+}));
